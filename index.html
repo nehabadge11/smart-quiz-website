@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+<title>Smart Quiz System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<button onclick="showTab('home')">Home</button>
+<button onclick="showTab('quiz')">Quiz</button>
+<button onclick="showTab('leaderboard')">Leaderboard</button>
+<button onclick="showTab('about')">About</button>
+<button onclick="showTab('contact')">Contact</button>
+<button onclick="toggleTheme()">🌙</button>
+</nav>
+
+<div class="container">
+
+<div id="home" class="tab">
+<h1>Smart Quiz System</h1>
+<p>Test your knowledge with interactive quiz.</p>
+<button onclick="showTab('quiz')">Start Quiz</button>
+</div>
+
+<div id="quiz" class="tab hidden">
+
+<div class="progress-bar">
+<div id="progress"></div>
+</div>
+
+<h2 id="question"></h2>
+
+<div class="options">
+<button class="option" onclick="checkAnswer(0)"></button>
+<button class="option" onclick="checkAnswer(1)"></button>
+<button class="option" onclick="checkAnswer(2)"></button>
+<button class="option" onclick="checkAnswer(3)"></button>
+</div>
+
+<p>Time Left: <span id="timer">10</span></p>
+
+<button onclick="nextQuestion()">Next</button>
+
+</div>
+
+<div id="leaderboard" class="tab hidden">
+<h2>Leaderboard</h2>
+<p id="leaderScore"></p>
+</div>
+
+<div id="about" class="tab hidden">
+<h2>About Project</h2>
+<p>This Smart Quiz Website is created using HTML, CSS and JavaScript for Client Side Scripting Micro Project.</p>
+</div>
+
+<div id="contact" class="tab hidden">
+<h2>Contact</h2>
+<input placeholder="Name"><br><br>
+<input placeholder="Email"><br><br>
+<textarea placeholder="Message"></textarea><br><br>
+<button>Send</button>
+</div>
+
+<div id="result" class="hidden">
+<h2>Your Score</h2>
+<h1 id="score"></h1>
+<button onclick="restartQuiz()">Restart</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
